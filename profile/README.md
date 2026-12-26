@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/led-banner.svg" alt="GUET-ADRI 校园大门口滚动通知屏" width="100%" />
 
+<p><a href="https://fuckguet.github.io/"><b>研究所门户 ↗</b></a>　·　<a href="https://fuckguet.github.io/#files">按平台下载</a>　·　<a href="https://fuckguet.github.io/#lab">运行记录</a></p>
+
 <h1>FuckGuet · 桂电非正常数字生物研究所</h1>
 
 **Guilin University of Electronic Technology Anomalous Digital Organisms Research Institute**
@@ -23,6 +25,17 @@
 | 想换个畅课客户端 | [畅课 Plus](https://github.com/FuckGuet/tronclass_plus) | [Android APK](https://github.com/FuckGuet/tronclass_plus/releases/latest) | [提交改动](https://github.com/FuckGuet/tronclass_plus/pulls) |
 
 <sub>下载链接指向各项目的发行页。反馈时请注明系统版本、应用版本和复现步骤，截图记得遮住姓名、学号和登录信息。</sub>
+
+<p align="center">
+<a href="https://github.com/FuckGuet/tronclass_plus"><img src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/tronclass_plus.svg" alt="tronclass_plus" width="48%" /></a>
+<a href="https://github.com/FuckGuet/shiguang-schedule-guet"><img src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/shiguang-schedule-guet.svg" alt="shiguang-schedule-guet" width="48%" /></a>
+<a href="https://github.com/FuckGuet/classroomlive"><img src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/classroomlive.svg" alt="classroomlive" width="48%" /></a>
+<a href="https://github.com/FuckGuet/gps-locator"><img src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/gps-locator.svg" alt="gps-locator" width="48%" /></a>
+</p>
+
+![研究所运行统计](https://raw.githubusercontent.com/FuckGuet/.github/main/assets/stats.svg)
+
+<sub>四个项目的星标、发行附件下载次数及默认分支提交总数（含 Fork 继承历史），每天更新。电池为模拟动画，不代表真实供电。</sub>
 
 ## 🐉 名誉所长致辞
 
@@ -57,6 +70,7 @@
 | `GUET-001` | [**TronClass Plus**](https://github.com/FuckGuet/tronclass_plus) | 🟠 Euclid | 畅课官方不干人事，我们连夜给它做了医美（甚至没打麻药），尝试恢复其作为现代软件应具备的基本生理功能。 |
 | `GUET-002` | [**拾光课程表**](https://github.com/FuckGuet/shiguang-schedule-guet) | 🟢 Safe | 再也不用为了看明天有没有早八，先看 3 秒开屏广告、转 5 秒圈、最后弹出一个『登录已过期』。顺手把课表、教务、电费缝合为完整数字生命体。 |
 | `GUET-003` | [**桂电智慧课堂**](https://github.com/FuckGuet/classroomlive) | 🟠 Euclid | 已将课堂收容进 Windows 窗口。关闭窗口并不会取消早八，请研究员知悉。 |
+| `GUET-004` | [**GPS Locator**](https://github.com/FuckGuet/gps-locator) | 🟢 Safe | 定位测试标本。手机已环游世界，研究员还在工位。 |
 | `GUET-∞` | **顺利毕业** | ⚫ Apollyon | 理论上存在，但尚未在实验室内找到可稳定复现的方法。 |
 
 ---
@@ -148,6 +162,8 @@
 无需提交个人简历，无需提供绩点证明，无需拥有完整的人格。
 
 **[挑一个项目](https://github.com/orgs/FuckGuet/repositories)，提交一个 Pull Request，即可开始您的第一次基因交流。**
+
+<p align="center"><a href="https://github.com/Kyanivl"><img width="48%" src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/Kyanivl.svg" alt="Kyanivl" /></a> <a href="https://github.com/Phiedeir"><img width="48%" src="https://raw.githubusercontent.com/FuckGuet/.github/main/assets/Phiedeir.svg" alt="Phiedeir" /></a></p>
 
 值班研究员（按公开提交记录列出，排名不分先后）：[@Kyanivl](https://github.com/Kyanivl) · [@Phiedeir](https://github.com/Phiedeir)
 

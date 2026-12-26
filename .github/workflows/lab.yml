@@ -1,0 +1,22 @@
+name: 更新研究所公开数据
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 16 * * *'
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./update.ps1
+      - run: |
+          git add assets/stats.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '更新研究所统计与广播'
+          git push

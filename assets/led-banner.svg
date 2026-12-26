@@ -33,9 +33,14 @@
       50%, 100% { opacity: 0.15; }
     }
     @keyframes marquee {
-      0% { transform: translateX(900px); }
+      0% { transform: translateX(24px); }
       100% { transform: translateX(-1650px); }
     }
+      .scan{animation:scan 5s linear infinite}
+    @keyframes scan{to{transform:translateY(58px)}}
+    @keyframes glitch{0%,95%,98%,100%{opacity:1}96%,99%{opacity:.65}}
+    #screen{animation:glitch 12s infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
 
   <!-- 金属外框 -->
@@ -57,7 +62,7 @@
   <line x1="24" y1="37" x2="876" y2="37" stroke="#451010" stroke-width="1" />
 
   <!-- 主滚动字幕区 -->
-  <g clip-path="url(#screen-clip)">
+  <g id="screen" clip-path="url(#screen-clip)">
     <g class="marquee-track">
       <text x="0" y="77" class="font-base" font-size="25" font-weight="800" fill="#ff2b2b" filter="url(#led-glow)" letter-spacing="2">
         ★ 热烈欢迎各位非正常碳基生物莅临指导 ★ 桂电一定要有电 ★ 珍爱生命 远离畅课 ★ 距离教务系统上次崩溃已过去：0 天 ★ 我是奶龙，我才是奶龙 ★ 非必要不早八 ★
@@ -74,4 +79,4 @@
   <text x="872" y="111" text-anchor="end" class="font-base" font-size="10.5" fill="#8f3232">
     SYS-ID: GUET-000
   </text>
-</svg>
+<rect class="scan" x="24" y="37" width="852" height="2" fill="#ff6240" opacity=".24"/></svg>
