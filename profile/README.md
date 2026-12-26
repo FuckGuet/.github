@@ -14,6 +14,16 @@
 
 ---
 
+## 🧰 新生急救站 · 先拿工具，再办入所手续
+
+| 今天遇到了什么？ | 项目与源码 | 下载 | 反馈 |
+| :--- | :--- | :--- | :--- |
+| 明天有早八吗？宿舍还有电吗？ | [拾光课程表](https://github.com/FuckGuet/shiguang-schedule-guet) | [Android APK](https://github.com/FuckGuet/shiguang-schedule-guet/releases/latest) | [报错](https://github.com/FuckGuet/shiguang-schedule-guet/issues) |
+| 想在电脑上用智慧课堂 | [桂电智慧课堂](https://github.com/FuckGuet/classroomlive) | [Windows x64](https://github.com/FuckGuet/classroomlive/releases/latest) | [报错](https://github.com/FuckGuet/classroomlive/issues) |
+| 想换个畅课客户端 | [畅课 Plus](https://github.com/FuckGuet/tronclass_plus) | [Android APK](https://github.com/FuckGuet/tronclass_plus/releases/latest) | [提交改动](https://github.com/FuckGuet/tronclass_plus/pulls) |
+
+<sub>下载链接指向各项目的发行页。反馈时请注明系统版本、应用版本和复现步骤，截图记得遮住姓名、学号和登录信息。</sub>
+
 ## 🐉 名誉所长致辞
 
 > **“我是奶龙，我才是奶龙！今天花江有电吗？没有电怎么写代码？”**  
@@ -46,12 +56,12 @@
 | :--- | :--- | :--- | :--- |
 | `GUET-001` | [**TronClass Plus**](https://github.com/FuckGuet/tronclass_plus) | 🟠 Euclid | 畅课官方不干人事，我们连夜给它做了医美（甚至没打麻药），尝试恢复其作为现代软件应具备的基本生理功能。 |
 | `GUET-002` | [**拾光课程表**](https://github.com/FuckGuet/shiguang-schedule-guet) | 🟢 Safe | 再也不用为了看明天有没有早八，先看 3 秒开屏广告、转 5 秒圈、最后弹出一个『登录已过期』。顺手把课表、教务、电费缝合为完整数字生命体。 |
-| `GUET-003` | `[数据删除]` | 🔴 Keter | 饼已经画好了，等群主高数考过 / 醒酒 / 找到对象就写（划掉，最后一条属于不可抗力）。 |
+| `GUET-003` | [**桂电智慧课堂**](https://github.com/FuckGuet/classroomlive) | 🟠 Euclid | 已将课堂收容进 Windows 窗口。关闭窗口并不会取消早八，请研究员知悉。 |
 | `GUET-∞` | **顺利毕业** | ⚫ Apollyon | 理论上存在，但尚未在实验室内找到可稳定复现的方法。 |
 
 ---
 
-## 🖥️ 研究所实时精神状态播报
+## 🖥️ 研究所精神状态播报 · 模拟日志
 
 ```log
 [03:14:07] [Info] 名誉所长奶龙巡视工位，并发出了一长串“今夜星光闪闪”
@@ -98,7 +108,7 @@
 
 <br />
 
-**领不到，赶紧去给上面两个仓库点个 Star 积点电子功德 🙏**
+**领不到，赶紧去给上面几个仓库点个 Star 积点电子功德 🙏**
 
 （顺便提个 PR 功德翻倍，奶龙所长亲自为您点赞 ✨）
 
@@ -137,7 +147,9 @@
 
 无需提交个人简历，无需提供绩点证明，无需拥有完整的人格。
 
-**提交一个 Pull Request，即可开始您的第一次基因交流。**
+**[挑一个项目](https://github.com/orgs/FuckGuet/repositories)，提交一个 Pull Request，即可开始您的第一次基因交流。**
+
+值班研究员（按公开提交记录列出，排名不分先后）：[@Kyanivl](https://github.com/Kyanivl) · [@Phiedeir](https://github.com/Phiedeir)
 
 ---
 
